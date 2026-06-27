@@ -1,0 +1,15 @@
+# Python Backend
+backend/venv/
+backend/__pycache__/
+backend/.env
+backend/*.pyc
+
+# React Frontend
+Remix-Entry-Automation/node_modules/
+Remix-Entry-Automation/dist/
+Remix-Entry-Automation/.env
+Remix-Entry-Automation/.DS_Store
+
+# General
+.DS_Store
+models/
